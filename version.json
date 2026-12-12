@@ -1,0 +1,6 @@
+{
+  "codigo": 4,
+  "nombre": "0.4",
+  "apk": "https://raw.githubusercontent.com/juandcrt/finanzas-actualizaciones/main/apk/MisFinanzas-4.apk",
+  "novedades": ["Lee mejor los avisos de Gmail y de tu banco", "Revisa tus notificaciones al reconectarse para no perder gastos", "Nuevo: Ajustes › Se anota solo › Revisar el lector", "Ya no anota dos veces el mismo pago (Yape + correo)"]
+}
